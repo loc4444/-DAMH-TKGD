@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Product Detail</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="product.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+    <header class="product-header">
+
+        <a href="home.html" class="back-btn">
+            <i class="fa-solid fa-arrow-left"></i>
+        </a>
+
+        <h2>Product Detail</h2>
+
+        <i id="favorite-btn" class="fa-regular fa-heart favorite-btn"></i>
+
+    </header>
+
+    <!-- Product Image -->
+    <section class="product-image">
+
+        <img id="product-image" src="" alt="Product">
+
+    </section>
+
+    <!-- Product Info -->
+    <section class="product-info">
+
+        <h2 id="product-name"></h2>
+
+        <div class="rating">
+
+            ⭐⭐⭐⭐⭐
+
+            <span>(4.9)</span>
+
+        </div>
+
+        <div class="price" id="product-price"></div>
+
+        <p class="description">
+
+            High-quality genuine product with official warranty.
+            Modern design, powerful performance and suitable for everyday use.
+
+        </p>
+
+    </section>
+
+    <!-- Color -->
+    <section class="option-box">
+
+        <h3>Color</h3>
+
+        <div class="color-list">
+
+            <span class="color black active"></span>
+
+            <span class="color blue"></span>
+
+            <span class="color gold"></span>
+
+        </div>
+
+    </section>
+
+    <!-- Storage -->
+    <section class="option-box">
+
+        <h3>Storage</h3>
+
+        <div class="storage-list">
+
+            <button class="storage active">128GB</button>
+
+            <button class="storage">256GB</button>
+
+            <button class="storage">512GB</button>
+
+        </div>
+
+    </section>
+
+    <!-- Bottom -->
+    <div class="bottom-action">
+
+        <button id="add-cart">
+
+            <i class="fa-solid fa-cart-shopping"></i>
+
+            Add To Cart
+
+        </button>
+
+        <button id="buy-now">
+
+            Buy Now
+
+        </button>
+
+    </div>
+
+</div>
+
+<script src="products.js"></script>
+
+<script src="product.js"></script>
+
+</body>
+
+</html>
